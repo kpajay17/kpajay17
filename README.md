@@ -1,24 +1,25 @@
 ## Hi there, I'm Ajay Prajapati 👋
 
-**Data Engineer** | Building scalable data pipelines and sharing practical tutorials on **Databricks, PySpark, Delta Lake, and Unity Catalog**.
+**Senior Data Engineer & Big Data Architect** | Designing scalable data platforms and sharing practical tutorials on **Big Data, Cloud, SQL, Data Lakehouse, and GenAI** on YouTube.
 
 [![YouTube](https://shields.io)](https://youtube.com)
 [![LinkedIn](https://shields.io)](https://linkedin.com)
 
 ---
 
-### 🎥 YouTube Playlists & Source Code
+### 🎥 Featured YouTube Playlists & Code (`Data Vibes with Ajay`)
 
-| Playlist / Topic | What You'll Learn | Watch & Code |
+| Playlist / Series | Focus Areas | Watch on YouTube |
 | :--- | :--- | :--- |
-| **🚀 PySpark Interview Questions** | `dropDuplicates()`, Window Functions, `left_anti` Joins, Optimization | [Watch Playlist](https://youtube.com) |
-| **🏗️ Delta Lake & Lakehouse** | ACID Transactions, Time Travel, Medallion Architecture, Vacuum | [Watch Playlist](https://youtube.com) |
-| **🔐 Databricks Unity Catalog** | Row Filters (RLS), Dynamic Column Masking (PII), Governance | [Watch Playlist](https://youtube.com) |
-| **🏆 End-to-End Databricks ETL** | Lakeflow, Bronze-Silver-Gold Pipeline Project | [Watch Video](https://youtube.com) |
+| **🚀 PySpark & Big Data Interviews** | Real-world coding questions, Window Functions, Joins, Optimization | [Watch Playlist](https://youtube.com/playlists) |
+| **🏗️ Delta Lake & Data Lakehouse** | ACID Transactions, Time Travel, Medallion Architecture, Performance | [Watch Playlist](https://youtube.com/playlists) |
+| **🔐 Data Governance & Security** | Unity Catalog, Row-Level Security, Dynamic Column Masking (PII) | [Watch Playlist](https://youtube.com/playlists) |
+| **🏆 End-to-End Data Engineering** | Production ETL Pipelines, SQL, Cloud Architecture & GenAI Workflows | [Explore Channel](https://youtube.com) |
 
 ---
 
-### 🛠️ Tech Stack
-* **Big Data & Processing:** Apache Spark, PySpark, Spark SQL
-* **Lakehouse & Cloud:** Databricks, Delta Lake, Unity Catalog, Lakeflow, Azure
-* **Languages & Databases:** Python, SQL, SQL Server
+### 🛠️ Core Expertise & Tech Stack
+* **Big Data & Distributed Computing:** Apache Spark, PySpark, Spark SQL, Hadoop Ecosystem
+* **Lakehouse & Cloud Platforms:** Databricks, Delta Lake, Unity Catalog, Lakeflow, Azure / Cloud Data Platforms
+* **Databases & Querying:** Advanced SQL, Data Modeling, Data Warehousing, ETL/ELT Pipelines
+* **Emerging Tech:** Generative AI (GenAI) for Data Engineering, LLM Workflows & RAG Foundations
