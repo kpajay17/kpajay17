@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi there, I'm Ajay Prajapati 👋
 
-<!--
-**kpajay17/kpajay17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Engineer** | Building scalable data pipelines and sharing practical tutorials on **Databricks, PySpark, Delta Lake, and Unity Catalog**.
 
-Here are some ideas to get you started:
+[![YouTube](https://shields.io)](https://youtube.com)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🎥 YouTube Playlists & Source Code
+
+| Playlist / Topic | What You'll Learn | Watch & Code |
+| :--- | :--- | :--- |
+| **🚀 PySpark Interview Questions** | `dropDuplicates()`, Window Functions, `left_anti` Joins, Optimization | [Watch Playlist](https://youtube.com) |
+| **🏗️ Delta Lake & Lakehouse** | ACID Transactions, Time Travel, Medallion Architecture, Vacuum | [Watch Playlist](https://youtube.com) |
+| **🔐 Databricks Unity Catalog** | Row Filters (RLS), Dynamic Column Masking (PII), Governance | [Watch Playlist](https://youtube.com) |
+| **🏆 End-to-End Databricks ETL** | Lakeflow, Bronze-Silver-Gold Pipeline Project | [Watch Video](https://youtube.com) |
+
+---
+
+### 🛠️ Tech Stack
+* **Big Data & Processing:** Apache Spark, PySpark, Spark SQL
+* **Lakehouse & Cloud:** Databricks, Delta Lake, Unity Catalog, Lakeflow, Azure
+* **Languages & Databases:** Python, SQL, SQL Server
