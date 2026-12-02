@@ -7,7 +7,7 @@
 
 ---
 
-### 🎥 Featured YouTube Playlists & Code (`Data Vibes with Ajay`)
+### 🎥 Featured YouTube Playlists & Code (`DataVibes with Ajay`)
 
 | Playlist / Series | Focus Areas | Watch on YouTube |
 | :--- | :--- | :--- |
