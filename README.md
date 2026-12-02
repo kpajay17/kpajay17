@@ -2,8 +2,7 @@
 
 **Senior Data Engineer & Big Data Architect** | Designing scalable data platforms and sharing practical tutorials on **Big Data, Cloud, SQL, Data Lakehouse, and GenAI** on YouTube.
 
-[![YouTube](https://shields.io)](https://www.youtube.com/@datavibeswithajay)
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/kpajay17/)
+▶️ **[Subscribe on YouTube (@datavibeswithajay)](https://youtube.com)** &nbsp;|&nbsp; 💼 **[Connect on LinkedIn](https://linkedin.com)**
 
 ---
 
